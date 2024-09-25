@@ -1,0 +1,23 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+
+public class HPBar : MonoBehaviour
+{
+    public Image healthBar;
+    public Data data;
+    public Text hpText;
+    void Start()
+    {
+        
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        hpText.text = data.playerHP+"HP/"+Math.Round(healthBar.fillAmount*100,2)+"%";
+        healthBar.fillAmount = data.playerHP / data.playerMaxHP;
+    }
+}

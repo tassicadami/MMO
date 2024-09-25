@@ -1,0 +1,24 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+[System.Flags]
+public enum Type : byte
+{
+    None = 0,
+    Weapon = 1,//2^0
+    Tool = 2,//2^1
+    Armor = 4,//2^2
+
+}
+
+[System.Serializable]
+public class Item
+{
+    public int ID;
+    public int MaxStack;
+    public Sprite Sprite;
+    public GameObject Reference;
+    public Type Type;
+    
+}
