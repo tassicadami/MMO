@@ -6,7 +6,7 @@ public class Inventory : MonoBehaviour
 {
     public Data data;
     public GameObject inventorySlots;
-    public GameObject selectedInventorySlot;
+    
 
     void Start()
     {
@@ -16,16 +16,6 @@ public class Inventory : MonoBehaviour
     
     void Update()
     {
-        /*if (Input.GetMouseButtonDown(0))
-        {
-            if (Physics.Raycast(Camera.main.ScreenPointToRay(Input.mousePosition), out RaycastHit hit))
-            {
-                if (hit.transform.tag == "Inventory_Slot")
-                {
-                    selectedInventorySlot = hit.transform.gameObject;
-                }
-            }
-        }*/
         if (Input.GetKeyDown(KeyCode.Escape))
         {
             
