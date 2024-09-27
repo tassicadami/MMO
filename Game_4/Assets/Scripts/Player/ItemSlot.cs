@@ -6,4 +6,5 @@ public class ItemSlot : MonoBehaviour
 {
     public GameObject item;
     public int stack;
+    public GameObject draggingSlot;
 }

@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 1536
     height: 820.8
   m_ShowMode: 4
-  m_Title: Hierarchy
+  m_Title: Inspector
   m_RootView: {fileID: 2}
   m_MinSize: {x: 875, y: 350}
   m_MaxSize: {x: 10000, y: 10000}
@@ -118,7 +118,7 @@ MonoBehaviour:
   m_MinSize: {x: 400, y: 200}
   m_MaxSize: {x: 32384, y: 16192}
   vertical: 1
-  controlID: 24200
+  controlID: 9916
 --- !u!114 &6
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -145,7 +145,7 @@ MonoBehaviour:
   m_MinSize: {x: 400, y: 200}
   m_MaxSize: {x: 32384, y: 16192}
   vertical: 0
-  controlID: 24201
+  controlID: 9917
 --- !u!114 &7
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -170,7 +170,7 @@ MonoBehaviour:
   m_MinSize: {x: 100, y: 200}
   m_MaxSize: {x: 8096, y: 16192}
   vertical: 1
-  controlID: 24246
+  controlID: 9900
 --- !u!114 &8
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -678,9 +678,9 @@ MonoBehaviour:
   m_PlayAudio: 0
   m_AudioPlay: 0
   m_Position:
-    m_Target: {x: -4.3574743, y: 3.489355, z: 0.282527}
+    m_Target: {x: -2.2450163, y: 6.4279213, z: -3.207519}
     speed: 2
-    m_Value: {x: -4.3574743, y: 3.489355, z: 0.28252703}
+    m_Value: {x: -2.2450163, y: 6.4279213, z: -3.207519}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -727,13 +727,13 @@ MonoBehaviour:
     m_GridAxis: 1
     m_gridOpacity: 0.5
   m_Rotation:
-    m_Target: {x: 0.11730605, y: 0.88112456, z: -0.33180273, w: 0.31763357}
+    m_Target: {x: 0.42493588, y: 0.21338315, z: -0.10588052, w: 0.87396866}
     speed: 2
-    m_Value: {x: 0.1172401, y: 0.8806292, z: -0.33161616, w: 0.317455}
+    m_Value: {x: 0.424695, y: 0.21326219, z: -0.1058205, w: 0.8734732}
   m_Size:
     m_Target: 0.24405101
     speed: 2
-    m_Value: 0.24405111
+    m_Value: 0.24405101
   m_Ortho:
     m_Target: 0
     speed: 2
@@ -871,7 +871,7 @@ MonoBehaviour:
     m_OverlaysVisible: 1
   m_LockTracker:
     m_IsLocked: 0
-  m_LastSelectedObjectID: -18208
+  m_LastSelectedObjectID: 25130
 --- !u!114 &17
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -904,9 +904,9 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: 04b1ffff
-      m_LastClickedID: -20220
-      m_ExpandedIDs: 1abaffff6abbffffb0ac00001aad000094ad00009aad000050ae00001caf0000
+      m_SelectedIDs: d2640000
+      m_LastClickedID: 25810
+      m_ExpandedIDs: 2afbffff4a6000002461000094610000fc61000058620000926200000e630000
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -970,23 +970,23 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Scripts/Player
+    - Assets/Prefabs/Items
     m_Globs: []
     m_OriginalText: 
     m_FilterByTypeIntersection: 0
   m_ViewMode: 1
   m_StartGridSize: 64
   m_LastFolders:
-  - Assets/Scripts/Player
+  - Assets/Prefabs/Items
   m_LastFoldersGridSize: -1
   m_LastProjectPath: C:\Users\HP_02\Documents\GitHub\MMO\Game_4
   m_LockTracker:
     m_IsLocked: 0
   m_FolderTreeState:
     scrollPos: {x: 0, y: 0}
-    m_SelectedIDs: 54b00000
-    m_LastClickedID: 45140
-    m_ExpandedIDs: 00000000fcab00000aac00000eac000058b1000000ca9a3b
+    m_SelectedIDs: 02670000
+    m_LastClickedID: 26370
+    m_ExpandedIDs: 00000000c2660000c4660000d66600000267000000ca9a3b
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1014,7 +1014,7 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs: 
     m_LastClickedID: 0
-    m_ExpandedIDs: 00000000fcab00000eac000000ca9a3b
+    m_ExpandedIDs: 00000000c2660000c466000000ca9a3b
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1042,7 +1042,7 @@ MonoBehaviour:
     m_SelectedInstanceIDs: 
     m_LastClickedInstanceID: 0
     m_HadKeyboardFocusLastEvent: 1
-    m_ExpandedInstanceIDs: 90730000de6500003e7400000000000012610000
+    m_ExpandedInstanceIDs: 90730000de6500003e74000000000000126100007e650000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1106,7 +1106,7 @@ MonoBehaviour:
     m_ControlHash: -371814159
     m_PrefName: Preview_InspectorPreview
   m_LastInspectedObjectInstanceID: -1
-  m_LastVerticalScrollValue: 0
+  m_LastVerticalScrollValue: 314.4001
   m_GlobalObjectId: 
   m_InspectorMode: 0
   m_LockTracker:
