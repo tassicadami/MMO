@@ -1,6 +1,8 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class Active_Radius : MonoBehaviour
 {
@@ -8,6 +10,7 @@ public class Active_Radius : MonoBehaviour
     public bool shop = false;
     public GameObject UIShop;
     public GameObject[] playerUI;
+    public GameObject keys;
     private void Update()
     {
         if(shop == true)
@@ -17,9 +20,11 @@ public class Active_Radius : MonoBehaviour
                 if(data.player.GetComponentInChildren<Rotate_Camera>().enabled == false)
                 {
                     PlayerUIActive();
+                    keys.transform.GetChild(0).GetComponent<Text>().text = "open Shop";
                 }
                 else
                 {
+                    keys.transform.GetChild(0).GetComponent<Text>().text = "close Shop";
                     UIShop.SetActive(true);
                     PlayerUIDeActive();
                 }
@@ -32,6 +37,8 @@ public class Active_Radius : MonoBehaviour
     {
         if (other.GetComponent<Shop>() == true ) 
         {
+            keys.transform.GetChild(0).gameObject.SetActive(true);
+            
             shop = true;
         }
     }
@@ -39,6 +46,8 @@ public class Active_Radius : MonoBehaviour
     {
         if (other.GetComponent<Shop>() == true)
         {
+            keys.transform.GetChild(0).gameObject.SetActive(false);
+            
             shop = false;
             PlayerUIActive();
 

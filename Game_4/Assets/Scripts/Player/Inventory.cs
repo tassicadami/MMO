@@ -8,10 +8,7 @@ public class Inventory : MonoBehaviour
     public GameObject inventorySlots;
     
 
-    void Start()
-    {
-        
-    }
+    
 
     
     void Update()
