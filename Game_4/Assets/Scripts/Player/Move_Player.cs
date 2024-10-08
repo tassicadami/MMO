@@ -15,8 +15,8 @@ public class Move_Player : MonoBehaviour
     private void Start()
     {
         data = Data.GetComponent<Data>();
-        speed = data.playerSpeed;
-        jumpForce = data.playerJumpForce;
+        speed = data.player.Speed;
+        jumpForce = data.player.JumpForce;
 
     }
     void Update()

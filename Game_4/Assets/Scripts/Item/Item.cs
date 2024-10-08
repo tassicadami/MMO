@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 
 [System.Flags]
-public enum Type : byte
+public enum TypeItem : byte
 {
     None = 0,
     Weapon = 1,//2^0
@@ -19,7 +19,7 @@ public class Item
     public int MaxStack;
     public Sprite Sprite;
     public GameObject Reference;
-    public Type Type;
+    public TypeItem Type;
     
 }
 

@@ -11,7 +11,7 @@ public class Attack : MonoBehaviour
     public void Active()
     {
         
-        data.playerHP -= Damage;
+        data.player.HP -= Damage;
         
     }
     public void DeActive()

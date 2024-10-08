@@ -13,11 +13,12 @@ public class Weapon_Collision : MonoBehaviour
     }
     private void OnTriggerEnter(Collider other)
     {
-        if (other.gameObject.GetComponent<Fermer>()==true)
+        if (other.gameObject.GetComponent<Mob>()==true)
         {
-            other.gameObject.GetComponent<Fermer>().HP -= damage;
-            if (other.gameObject.GetComponent<Fermer>().HP <= 0)
+            other.gameObject.GetComponent<Mob>().HP -= damage;
+            if (other.gameObject.GetComponent<Mob>().HP <= 0)
             {
+                data.player.CurrentExperience+=other.gameObject.GetComponent<Mob>().GiveExpierence;
                 Destroy(other.gameObject);
             }
             

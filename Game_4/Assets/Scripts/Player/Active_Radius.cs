@@ -17,7 +17,7 @@ public class Active_Radius : MonoBehaviour
         {
             if (Input.GetKeyDown(KeyCode.E))
             {
-                if(data.player.GetComponentInChildren<Rotate_Camera>().enabled == false)
+                if(data.player.player.GetComponentInChildren<Rotate_Camera>().enabled == false)
                 {
                     PlayerUIActive();
                     keys.transform.GetChild(0).GetComponent<Text>().text = "open Shop";
@@ -56,7 +56,7 @@ public class Active_Radius : MonoBehaviour
     }
     public void PlayerUIActive()
     {
-        data.player.GetComponent<Move_Player>().enabled = true;
+        data.player.player.GetComponent<Move_Player>().enabled = true;
         UIShop.SetActive(false);
         foreach (GameObject i in playerUI)
         {
@@ -79,7 +79,7 @@ public class Active_Radius : MonoBehaviour
     }
     public void PlayerUIDeActive()
     {
-        data.player.GetComponent<Move_Player>().enabled = false;
+        data.player.player.GetComponent<Move_Player>().enabled = false;
         foreach (GameObject i in playerUI)
         {
             if (i.GetComponent<Rotate_Camera>())

@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -17,24 +18,24 @@ public class Data : MonoBehaviour
         inventorySlots_.SetActive(false);
     }
 
+
     private void Update()
     {
-        if (playerHP <= 0)
+        if (player.HP <= 0)
         {
-            Destroy(player.gameObject);
+            Destroy(player.player.gameObject);
         }
-        
+        if (player.CurrentExperience>=player.ExperienceForNextLevel) 
+        {
+            player.CurrentExperience = player.CurrentExperience-player.ExperienceForNextLevel;
+            player.ExperienceForNextLevel = (int)(player.ExperienceForNextLevel*1.2f);
+            player.Level += 1;
+        }
     }
-
     //Player
 
+    public Player player;
     public GameObject inventorySlots_;
-    public GameObject player;
-    public float playerSpeed = 10f;
-    public float playerJumpForce = 10f;
-    public float playerMaxHP = 100f;
-    public float playerHP = 85f;
-    public int playerMoney = 0;
     public GameObject[] inventoryItemSlots;
     
 
@@ -50,9 +51,12 @@ public class Data : MonoBehaviour
     
     public float swordDamage=30f;
 
+    //Quest
+    public Quest[] Quests;
+
     //Mobs
     
-    public Mobs fermer;
+    public Mobs[] Mobs;
     
     
     

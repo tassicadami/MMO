@@ -17,7 +17,7 @@ public class HPBar : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        hpText.text = data.playerHP+"HP/"+Math.Round(healthBar.fillAmount*100,2)+"%";
-        healthBar.fillAmount = data.playerHP / data.playerMaxHP;
+        hpText.text = data.player.HP+"HP/"+Math.Round(healthBar.fillAmount*100,2)+"%";
+        healthBar.fillAmount = data.player.HP / data.player.MaxHP;
     }
 }
