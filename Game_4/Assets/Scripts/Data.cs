@@ -52,7 +52,7 @@ public class Data : MonoBehaviour
     public float swordDamage=30f;
 
     //Quest
-    public Quest[] Quests;
+    public List<Quests> Quests;
 
     //Mobs
     

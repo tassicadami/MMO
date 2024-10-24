@@ -8,7 +8,9 @@ public class Active_Radius : MonoBehaviour
 {
     public Data data;
     public bool shop = false;
+    public bool quest = false;
     public GameObject UIShop;
+    public GameObject UIQuest;
     public GameObject[] playerUI;
     public GameObject keys;
     private void Update()
@@ -32,6 +34,26 @@ public class Active_Radius : MonoBehaviour
             }
             
         }
+        if (quest == true)
+        {
+            if (Input.GetKeyDown(KeyCode.E))
+            {
+                if (data.player.player.GetComponentInChildren<Rotate_Camera>().enabled == false)
+                {
+                    PlayerUIActive();
+                    keys.transform.GetChild(0).GetComponent<Text>().text = "open Quest";
+                }
+                else
+                {
+                    
+                    keys.transform.GetChild(0).GetComponent<Text>().text = "close Quest";
+                    UIQuest.SetActive(true);
+                    PlayerUIDeActive();
+                }
+
+            }
+
+        }
     }
     private void OnTriggerStay(Collider other)
     {
@@ -40,6 +62,15 @@ public class Active_Radius : MonoBehaviour
             keys.transform.GetChild(0).gameObject.SetActive(true);
             
             shop = true;
+        }
+        else if (other.GetComponent<Quest_Manager>() == true)
+        {
+            keys.transform.GetChild(0).gameObject.SetActive(true);
+            UIQuest.transform.GetChild(0).transform.GetChild(0).transform.GetChild(0).transform.GetChild(1)
+                .GetComponent<Text>().text = other.GetComponent<Quest_Manager>().newQuest.questDescription;
+            UIQuest.transform.GetChild(0).transform.GetChild(0).transform.GetChild(0).transform.GetChild(0)
+                .GetComponent<Text>().text = other.GetComponent<Quest_Manager>().newQuest.questName;
+            quest = true;
         }
     }
     private void OnTriggerExit(Collider other)
@@ -53,11 +84,19 @@ public class Active_Radius : MonoBehaviour
 
 
         }
+        else if (other.GetComponent<Quest_Manager>() == true)
+        {
+            keys.transform.GetChild(0).gameObject.SetActive(true);
+
+            quest = false;
+            PlayerUIActive();
+        }
     }
     public void PlayerUIActive()
     {
         data.player.player.GetComponent<Move_Player>().enabled = true;
         UIShop.SetActive(false);
+        UIQuest.SetActive(false);
         foreach (GameObject i in playerUI)
         {
             if (i.GetComponent<Rotate_Camera>())
