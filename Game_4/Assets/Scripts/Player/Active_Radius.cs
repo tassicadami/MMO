@@ -11,6 +11,7 @@ public class Active_Radius : MonoBehaviour
     public bool quest = false;
     public GameObject UIShop;
     public GameObject UIQuest;
+    public GameObject shopObject;
     public GameObject[] playerUI;
     public GameObject keys;
     private void Update()
@@ -21,6 +22,7 @@ public class Active_Radius : MonoBehaviour
             {
                 if(data.player.player.GetComponentInChildren<Rotate_Camera>().enabled == false)
                 {
+                    
                     PlayerUIActive();
                     keys.transform.GetChild(0).GetComponent<Text>().text = "open Shop";
                 }
@@ -28,6 +30,7 @@ public class Active_Radius : MonoBehaviour
                 {
                     keys.transform.GetChild(0).GetComponent<Text>().text = "close Shop";
                     UIShop.SetActive(true);
+                    shopObject.GetComponent<Shop_Manager>().SetProduct();
                     PlayerUIDeActive();
                 }
                 
@@ -55,12 +58,12 @@ public class Active_Radius : MonoBehaviour
 
         }
     }
-    private void OnTriggerStay(Collider other)
+    private void OnTriggerEnter(Collider other)
     {
         if (other.GetComponent<Shop>() == true ) 
         {
             keys.transform.GetChild(0).gameObject.SetActive(true);
-            
+            shopObject = other.gameObject;
             shop = true;
         }
         else if (other.GetComponent<Quest_Manager>() == true)
