@@ -1,2 +1,2 @@
 # MMO
- My ultra casal game
+ My ultra casual game
