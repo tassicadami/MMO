@@ -14,7 +14,7 @@ public enum QuestType : byte
 public enum QuestStatus : byte
 {
     
-    notStarts = 0,
+    notStart = 0,
     inProgress = 1,//2^0
     completed = 2,//2^1
     failed = 4,//2^2
@@ -36,7 +36,7 @@ public class Quests
         questName = name;
         questDescription = desc;
         objectives = objs;
-        questStatus = (QuestStatus)1;
+        questStatus = (QuestStatus)0;
     }
 
     public void CompleteQuest()

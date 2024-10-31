@@ -12,6 +12,7 @@ public class Active_Radius : MonoBehaviour
     public GameObject UIShop;
     public GameObject UIQuest;
     public GameObject shopObject;
+    public GameObject questObject;
     public GameObject[] playerUI;
     public GameObject keys;
     private void Update()
@@ -69,11 +70,10 @@ public class Active_Radius : MonoBehaviour
         else if (other.GetComponent<Quest_Manager>() == true)
         {
             keys.transform.GetChild(0).gameObject.SetActive(true);
-            UIQuest.transform.GetChild(0).transform.GetChild(0).transform.GetChild(0).transform.GetChild(1)
-                .GetComponent<Text>().text = other.GetComponent<Quest_Manager>().newQuest.questDescription;
-            UIQuest.transform.GetChild(0).transform.GetChild(0).transform.GetChild(0).transform.GetChild(0)
-                .GetComponent<Text>().text = other.GetComponent<Quest_Manager>().newQuest.questName;
+            questObject = other.gameObject;
+            questObject.GetComponent<Quest_Manager>().AddDescriptionAndNameQuest();
             quest = true;
+            
         }
     }
     private void OnTriggerExit(Collider other)
