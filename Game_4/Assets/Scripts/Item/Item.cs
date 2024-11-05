@@ -16,6 +16,7 @@ public enum TypeItem : byte
 public class Item
 {
     public int ID;
+    public string name;
     public int MaxStack;
     public Sprite Sprite;
     public GameObject Reference;

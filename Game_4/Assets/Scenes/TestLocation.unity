@@ -749,8 +749,10 @@ MonoBehaviour:
   newQuest:
     questName: two
     questDescription: haha
-    objectives:
-    - shop
+    toWalk: {fileID: 0}
+    killEntitys: []
+    giveItems: []
+    amout: 
     questStatus: 0
     questType: 1
   button: {fileID: 1478820305}
@@ -10849,11 +10851,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 1392657777678570, guid: ccd64f90b962e4a789be11ce73c18abe, type: 3}
   m_PrefabInstance: {fileID: 1066243136}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &942437059 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6249907404655807074, guid: 81c62d42c16a81f4f9e54c0144ce74b4, type: 3}
-  m_PrefabInstance: {fileID: 6824254772039694033}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &942981433
 GameObject:
   m_ObjectHideFlags: 0
@@ -18158,10 +18155,13 @@ MonoBehaviour:
   newQuest:
     questName: first
     questDescription: hihi
-    objectives:
-    - shop
+    toWalk: {fileID: 0}
+    killEntitys:
+    - {fileID: 2214929494429952066, guid: fe8cdde5d1f7caa448a4b197fe612a40, type: 3}
+    giveItems: []
+    amout: 01000000
     questStatus: 0
-    questType: 1
+    questType: 4
   button: {fileID: 1478820305}
   UIDescriptionQuest: {fileID: 1899960577}
   UINameQuest: {fileID: 2053882783}
@@ -22611,10 +22611,11 @@ MonoBehaviour:
   cameraWheelSpeed: 300
   AllItems:
   - ID: 0
+    name: Torch
     MaxStack: 1
     Sprite: {fileID: -905717643, guid: c1264543cf82e264c916c4f7a31bdd09, type: 3}
     Reference: {fileID: 7317017509592378595, guid: 38d13ac98dd18f3428ec076320f9dc65, type: 3}
-    Type: 2
+    Type: 3
   swordDamage: 30
   Quests: []
   Mobs:
@@ -22969,6 +22970,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6416236116233226726, guid: 81c62d42c16a81f4f9e54c0144ce74b4, type: 3}
   m_PrefabInstance: {fileID: 6824254772039694033}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &578921617261296819 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6249907404655807074, guid: 81c62d42c16a81f4f9e54c0144ce74b4, type: 3}
+  m_PrefabInstance: {fileID: 6824254772039694033}
+  m_PrefabAsset: {fileID: 0}
 --- !u!114 &1656285404446698364
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23195,7 +23201,7 @@ PrefabInstance:
     - target: {fileID: 502196305, guid: 81c62d42c16a81f4f9e54c0144ce74b4, type: 3}
       propertyPath: playerUI.Array.data[0]
       value: 
-      objectReference: {fileID: 942437059}
+      objectReference: {fileID: 578921617261296819}
     - target: {fileID: 502196305, guid: 81c62d42c16a81f4f9e54c0144ce74b4, type: 3}
       propertyPath: playerUI.Array.data[1]
       value: 

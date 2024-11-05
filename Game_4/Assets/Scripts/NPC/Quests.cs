@@ -8,7 +8,8 @@ public enum QuestType : byte
     None = 0,
     walk = 1,//2^0
     find_give = 2,//2^1
-    parent = 4,//2^2
+    killing = 4,//2^2
+    parent = 8,//2^3
     
 }
 public enum QuestStatus : byte
@@ -24,18 +25,21 @@ public class Quests
 {
     public string questName;
     public string questDescription;
-    public List<string> objectives;
+    public Quests parent;
+    public GameObject toWalk;
+    public GameObject[] killEntitys;
+    public GameObject[] giveItems;
+    public int[] amout;
     public QuestStatus questStatus;
     public QuestType questType;
     private Timer timer = null;
     private float timeLimit = -1;
     private float timeCurrent = -1;
 
-    public Quests(string name, string desc, List<string> objs)
+    public Quests(string name, string desc)
     {
         questName = name;
-        questDescription = desc;
-        objectives = objs;
+        questDescription = desc;        
         questStatus = (QuestStatus)0;
     }
 

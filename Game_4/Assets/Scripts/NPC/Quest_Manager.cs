@@ -32,7 +32,7 @@ public class Quest_Manager : MonoBehaviour
         newQuest.questStatus = (QuestStatus)1;
         data.Quests.Add(newQuest);
     }
-    public void CompleteObjective(string objective)
+    /*public void CompleteObjective(string objective)
     {
         if (newQuest.objectives.Contains(objective))
         {
@@ -43,5 +43,5 @@ public class Quest_Manager : MonoBehaviour
                 Debug.Log($" вест '{newQuest.questName}' завершен!");
             }
         }
-    }
+    }*/
 }
