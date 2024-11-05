@@ -25,10 +25,12 @@ public class Quests
 {
     public string questName;
     public string questDescription;
+    public int GiveExpierence;
     public Quests parent;
+    public GameObject NPC;
     public GameObject toWalk;
     public GameObject[] killEntitys;
-    public GameObject[] giveItems;
+    public GameObject[] findItems;
     public int[] amout;
     public QuestStatus questStatus;
     public QuestType questType;

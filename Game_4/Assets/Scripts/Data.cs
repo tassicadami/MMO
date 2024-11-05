@@ -53,10 +53,11 @@ public class Data : MonoBehaviour
 
     //Quest
     public List<Quests> Quests;
-
+    public Quest_Controller questController;
     //Mobs
     
     public Mobs[] Mobs;
+    
     
     
     

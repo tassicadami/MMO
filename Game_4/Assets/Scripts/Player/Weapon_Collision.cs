@@ -18,6 +18,7 @@ public class Weapon_Collision : MonoBehaviour
             other.gameObject.GetComponent<Mob>().HP -= damage;
             if (other.gameObject.GetComponent<Mob>().HP <= 0)
             {
+                data.questController.KillingQuest(other.gameObject);
                 data.player.CurrentExperience+=other.gameObject.GetComponent<Mob>().GiveExpierence;
                 Destroy(other.gameObject);
             }
