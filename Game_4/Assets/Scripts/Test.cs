@@ -1,38 +1,51 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.IO;
+using System.Linq;
 using UnityEngine;
 using UnityEngine.UI;
+using YamlDotNet.Serialization;
 
 public class Test : MonoBehaviour
 {
-    public GameObject draggingItem;
-
-    
-
-    public void MoveAndRplaceItem()
+    public Data data;
+    public void test()
     {
-        if (draggingItem.GetComponent<ItemSlot>().item == null)
+        Debug.Log(data.AllItems[0].Type);
+    }
+
+    [System.Serializable]
+    public class Items_
+    {
+        public List<Item> Torch;
+        public List<Item> Torch2;
+    }
+    
+    public void LoadConfig()
+    {
+        string path = Path.Combine("Assets/Yaml_Files/", "test.yml");
+        if (File.Exists(path))
         {
-            if (gameObject.GetComponentInParent<ItemSlot>().item != null)
+            var deserializer = new DeserializerBuilder().Build();
+            using (var reader = new StreamReader(path))
             {
-                draggingItem.GetComponent<ItemSlot>().item = gameObject.GetComponentInParent<ItemSlot>().item;
-                gameObject.transform.parent.GetChild(1).GetComponent<Image>().color = new Color(255,255,255,1);
-               
+                
+                Items_ config = deserializer.Deserialize<Items_>(reader);
+                Debug.Log(config.Torch.Count);
+                
+                foreach (var item in config.Torch)
+                {
+                    Debug.Log($"ID{item.ID}");
+                    Debug.Log($"Name{item.name}");
+                    Debug.Log($"Type{item.Type}");
+                }
+                
                 
             }
         }
         else
         {
-            if (gameObject.GetComponentInParent<ItemSlot>().item == null)
-            {
-                gameObject.GetComponentInParent<ItemSlot>().item = draggingItem.GetComponent<ItemSlot>().item;
-                draggingItem.GetComponent<ItemSlot>().item = null;
-                gameObject.transform.parent.GetChild(1).GetComponent<Image>().color = new Color(240, 126, 45, 1);
-
-            }
+            Debug.LogError("Config file not found.\n"+path);
         }
-        
-        
     }
-    
 }
