@@ -15,6 +15,7 @@ public class Mob : MonoBehaviour
     public int mobType;
     void Start()
     {
+        data = GameObject.Find("Data").GetComponent<Data>();
         GetComponent<Animator>().SetBool("Walk", true);
         GetComponent<Animator>().SetBool("Attack", false);
         HP =data.Mobs[mobType].HP;
@@ -22,6 +23,7 @@ public class Mob : MonoBehaviour
         Damage = data.Mobs[mobType].Damage;
         GiveExpierence = data.Mobs[mobType].GiveExpierence;
         Attack.Damage = Damage;
+        
     }
     void Update()
     {

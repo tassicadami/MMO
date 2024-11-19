@@ -1,12 +1,7 @@
-Torch:
+Torch: 
   - ID: 0
   - name: torch
-  - MaxStack: 1
-  - Sprite: #Assets\Prefabs\Items\Torcher\TorcherSprite.png
-  - Reference: #Assets\Prefabs\Items\Torcher\TorcherItem.prefab
-  - Type: Weapon,Tool
-
-Torch2:
-  - ID: 1
-
-
+  - MaxStack: 10
+  - Sprite: null
+  - Reference: null
+  - Type: 3

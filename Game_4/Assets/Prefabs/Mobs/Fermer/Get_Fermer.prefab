@@ -735,8 +735,10 @@ MonoBehaviour:
   HP: 0
   MaxHP: 0
   Damage: 0
+  GiveExpierence: 0
   Attack: {fileID: 5080106147274557485}
   hpSpriteRenderer: {fileID: 1953760605}
+  mobType: 0
 --- !u!195 &2401092986192810744
 NavMeshAgent:
   m_ObjectHideFlags: 0
