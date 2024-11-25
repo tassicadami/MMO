@@ -12,12 +12,13 @@ public class Move_Player : MonoBehaviour
     private Data data;
     public GameObject Data;
     [SerializeField] Transform cameraTransform;
+    private Animator animator;
     private void Start()
     {
         data = Data.GetComponent<Data>();
         speed = data.player.Speed;
         jumpForce = data.player.JumpForce;
-
+        animator = gameObject.GetComponent<Animator>();
     }
     void Update()
     {
@@ -36,6 +37,16 @@ public class Move_Player : MonoBehaviour
 
         Vector3 moveDir = forwardRelative + rightRelative;
 
+        
+        
+        if(moveVector.x != 0 || moveVector.z != 0)
+        {
+            animator.SetBool("Move", true);
+        }
+        else
+        {
+            animator.SetBool("Move",false);   
+        }
         if (Input.GetKey(KeyCode.LeftShift))
         {
             GetComponent<Rigidbody>().MovePosition(

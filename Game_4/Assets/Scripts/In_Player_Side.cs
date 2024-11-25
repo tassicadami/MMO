@@ -6,6 +6,11 @@ public class In_Player_Side : MonoBehaviour
 {
     public Transform player;
     public Vector3 sidePlayer;
+
+    private void Start()
+    {
+        player = GameObject.FindGameObjectWithTag("Player").GetComponent<Transform>();
+    }
     void Update()
     {
         
