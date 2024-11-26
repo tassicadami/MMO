@@ -16,6 +16,7 @@ public class AI_Mob : MonoBehaviour
         agr = false;
         nextPosition = transform;
         navmesh = GetComponent<NavMeshAgent>();
+        player = GameObject.FindGameObjectWithTag("Player");
     }
 
     // Update is called once per frame

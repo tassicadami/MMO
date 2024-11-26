@@ -41,11 +41,15 @@ public class Move_Player : MonoBehaviour
         
         if(moveVector.x != 0 || moveVector.z != 0)
         {
+
             animator.SetBool("Move", true);
         }
         else
         {
-            animator.SetBool("Move",false);   
+            
+            animator.SetBool("Move", false);
+            
+
         }
         if (Input.GetKey(KeyCode.LeftShift))
         {
