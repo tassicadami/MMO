@@ -15,6 +15,8 @@ public class Attack_Player : MonoBehaviour
     public void Attack_false()
     {
         animator.SetInteger("Hand_Attack", 0);
+        
+        
         weapon.GetComponent<BoxCollider>().enabled = false;
 
 

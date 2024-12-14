@@ -15,6 +15,7 @@ public class Player
     public int ExperienceForNextLevel;
     public int CurrentExperience;
     public int Level;
+    public int mouseSensivity;
 
-    
+
 }
