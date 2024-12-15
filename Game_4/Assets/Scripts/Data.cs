@@ -32,10 +32,17 @@ public class Data : MonoBehaviour
             player.Level += 1;
         }
     }
+    //Game
+
+    public bool isPaused;
+    public Stop_Game stop_Game;
+    public Skill_Tree skill_Tree;
+
     //Player
 
     public Player player;
     public GameObject inventorySlots_;
+    public GameObject[] player_Model;
     public GameObject[] inventoryItemSlots;
     
 
