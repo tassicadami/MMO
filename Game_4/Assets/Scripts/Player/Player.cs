@@ -16,6 +16,7 @@ public class Player
     public int CurrentExperience;
     public int Level;
     public int mouseSensivity;
+    public int skillPoint;
 
 
 }

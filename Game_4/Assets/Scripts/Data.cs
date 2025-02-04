@@ -30,6 +30,11 @@ public class Data : MonoBehaviour
             player.CurrentExperience = player.CurrentExperience-player.ExperienceForNextLevel;
             player.ExperienceForNextLevel = (int)(player.ExperienceForNextLevel*1.2f);
             player.Level += 1;
+            if(player.Level%10 == 0)
+            {
+                player.skillPoint += 9;
+            }
+            player.skillPoint += 1;
         }
     }
     //Game
